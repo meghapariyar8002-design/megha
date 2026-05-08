@@ -1,0 +1,15 @@
+/* Remove underline from all links in header */
+nav .nav-link {
+    text-decoration: none;
+    color: blue; /* Or your preferred color */
+}
+
+/* Add underline only to the active link */
+nav .nav-link.active {
+    text-decoration: underline;
+}
+
+/* Optional: Add underline back on hover for user experience */
+nav .nav-link:hover {
+    text-decoration: underline;
+}
